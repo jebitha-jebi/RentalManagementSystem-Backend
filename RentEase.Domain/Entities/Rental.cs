@@ -7,11 +7,11 @@ namespace RentEase.Domain.Entities
     public class Rental
     {
 
-        public int RentalID { get; set; }
+        public int RentalId { get; set; }
 
         public string CustomerName { get; set; } = string.Empty;
 
-        public string PhoneNumber { get; set; } = string.Empty;
+        public string MobileNumber { get; set; } = string.Empty;
 
         public string PropertyName { get; set; } = string.Empty;
 
