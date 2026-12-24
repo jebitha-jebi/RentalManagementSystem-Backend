@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RentEase.Application/RentEase.Application.csproj" />
+  <Project Path="RentEase.Domain/RentEase.Domain.csproj" />
+  <Project Path="RentEase.Infrastructure/RentEase.Infrastructure.csproj" />
+  <Project Path="RentEase.WebApi/RentEase.WebApi.csproj" />
+</Solution>
